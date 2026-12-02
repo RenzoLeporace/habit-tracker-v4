@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="docs/icono.png" alt="Ícono de Mi espacio" width="96" height="96">
+<img src="docs/icono.png" alt="Ícono de Habit Tracker" width="96" height="96">
 
-# Mi espacio
+# Habit Tracker
 
 **Hábitos, rutina diaria, tareas semanales y finanzas personales en una sola app Flutter.**
 
