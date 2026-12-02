@@ -27,6 +27,7 @@
 
 - [Capturas](#capturas)
 - [Qué podés hacer](#qué-podés-hacer)
+- [Uso de IA](#uso-de-ia)
 - [Demo](#demo)
 - [Finanzas](#finanzas)
 - [Arquitectura](#arquitectura)
@@ -56,6 +57,10 @@
 
 La interfaz se adapta a escritorio (menú lateral) y a celular (barra inferior), y usa formatos de Argentina:
 `$ 1.234,50`, fechas `dd/mm/aaaa` y calendarios en español.
+
+## Uso de IA
+
+Se utilizó IA (Codex) como apoyo para implementar y ampliar funcionalidades, depurar y preparar documentación. Renzo Leporace dirigió el producto y sus decisiones funcionales; el repositorio incluye análisis y pruebas automatizadas.
 
 ## Demo
 
